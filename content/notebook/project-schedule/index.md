@@ -15,6 +15,6 @@ This was our proposed schedule for the puzzle. The dates come from the annotated
 | Week of 9 November | Review the results if the first trial worked. |
 | Later in November, if needed | Repeat the trial and review the second set of results. |
 
-The [class report](../../project/final-outcome/mycelium-class-report.pdf) records the molding and agar observations. Completion dates for the puzzle trials were not recorded.
+The [class report](https://ift-biolab.github.io/2027-paul-lamour/project/final-outcome/mycelium-class-report.pdf) records the molding and agar observations. Completion dates for the puzzle trials were not recorded.
 
 [Download the original annotated Gantt calendar (PDF)](mycelium-gantt.pdf)

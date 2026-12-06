@@ -23,6 +23,6 @@ Carolyn Haase and Paul Lamour · Biomaterials, DBLT Elective · 2026–2027. Cou
 
 ## Current status
 
-We drew the puzzle, designed a mold with removable panels, and compared two shapes made in the class exercise. We also photographed growth on agar. The four patterned cubes and the assembled game are still at the design stage. [See the class results](../final-outcome/index.md).
+We drew the puzzle, designed a mold with removable panels, and compared two shapes made in the class exercise. We also photographed growth on agar. The four patterned cubes and the assembled game are still at the design stage. [See the class experiments](../../experiments/_index.md).
 
 [Download our project presentation (PDF)](mycelium-puzzle-presentation.pdf)

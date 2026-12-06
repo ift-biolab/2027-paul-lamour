@@ -13,7 +13,11 @@ We used mycelium from an existing lab block, distilled water and the sculpting m
 
 ## Observations
 
-After demolding, we photographed the upper and lower surfaces. The square sample kept a clearer outline. The round mold had an open side and was harder to pack. [View both samples in the results](../../project/final-outcome/index.md#evidence).
+After demolding, we photographed the upper and lower surfaces. The square sample kept a clearer outline. The round mold had an open side and was harder to pack.
+
+![Square and round class samples, photographed from below and above after demolding.](demolded-samples.jpg)
+
+*The square sample is on the left in both photos. The top photo shows the undersides of the samples and the bottom photo shows their upper surfaces.*
 
 ## Interpretation
 

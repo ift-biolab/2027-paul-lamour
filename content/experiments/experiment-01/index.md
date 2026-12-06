@@ -1,56 +1,20 @@
 ---
-title: "Experiment 01"
+title: "Experiment 01 — Molded samples"
 weight: 10
 ---
 
-> Placeholder experiment structure. No laboratory procedure or research result is supplied.
-
 ## Question
 
-What does this experiment test?
-
-## Hypothesis
-
-What outcome is expected, and why?
-
-## Variables
-
-- Independent variable:
-- Controlled variables:
-- Measured responses:
-- Control condition:
-- Number of replicates:
+How well did the same mycelium mixture keep its shape in a square mold and a round mold?
 
 ## Materials and setup
 
-List only what was actually used.
-
-## Procedure
-
-1. Step
-2. Step
-
-## Data
-
-Insert a table, plot or link to a data file.
+We used mycelium from an existing lab block, distilled water and the sculpting mix supplied in class. We broke up the block, prepared a single mixture, packed it into both molds and labeled the samples.
 
 ## Observations
 
-Describe what was directly observed.
+After demolding, we photographed the upper and lower surfaces. The square sample kept a clearer outline. The round mold had an open side and was harder to pack. [View both samples in the results](../../project/final-outcome/index.md#evidence).
 
 ## Interpretation
 
-Explain what the observations may mean and state uncertainty.
-
-## Problems and deviations
-
-Record contamination, failed samples and protocol changes.
-
-## Next iteration
-
-State one justified change.
-
-## Image example
-
-![Placeholder frame demonstrating an image stored next to this page](example-image.svg)
-
+Packing is one possible explanation for the difference. We did not record packing density or repeat the comparison under matched conditions. For the puzzle, the next check would be whether a cube releases from the new frame with its edges intact.

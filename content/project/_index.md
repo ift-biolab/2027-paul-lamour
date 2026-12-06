@@ -3,11 +3,11 @@ title: "Project"
 weight: 10
 ---
 
-> Placeholder section. Complete each page as your project develops.
+**Mycelium Puzzle** is a design for four cubes that children can turn and rearrange to complete six pictures. We explored two parts of the idea in class: how well mycelium holds a molded shape and what its surface looks like as it grows.
 
-- [Overview](overview/index.md)
-- [Research Question](research-question/index.md)
-- [State of the Art](state-of-the-art/index.md)
-- [Methodology](methodology/index.md)
-- [Final Outcome](final-outcome/index.md)
-- [References](references/index.md)
+- [Overview](overview/index.md) — the puzzle concept and sketch
+- [Research Question](research-question/index.md) — what a playable cube would need to do
+- [State of the Art](state-of-the-art/index.md) — earlier work on molds and surface patterns
+- [Methodology](methodology/index.md) — the mold design and planned trials
+- [Final Outcome](final-outcome/index.md) — observations from our samples and what remains to be tested
+- [References](references/index.md) — the three papers used in our report

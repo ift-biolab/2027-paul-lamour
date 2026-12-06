@@ -3,6 +3,7 @@ title: "Experiments"
 weight: 20
 ---
 
-> Placeholder section. Copy the example folder for each new experiment.
+We documented two exercises for the Mycelium Puzzle project.
 
-[Experiment 01](experiment-01/index.md) provides the structure. It contains no laboratory instructions or results.
+- [Experiment 01 — Molded samples](experiment-01/index.md)
+- [Experiment 02 — Growth on agar](experiment-02/index.md)

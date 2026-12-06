@@ -9,5 +9,5 @@ weight: 10
 - [Research Question](research-question/index.md) — what a playable cube would need to do
 - [State of the Art](state-of-the-art/index.md) — earlier work on molds and surface patterns
 - [Methodology](methodology/index.md) — the mold design and planned trials
-- [Final Outcome](final-outcome/index.md) — observations from our samples and what remains to be tested
+- [Final Outcome](final-outcome/index.md) — current status of the puzzle and the tests we plan to carry out
 - [References](references/index.md) — the three papers used in our report

@@ -3,7 +3,7 @@ title: "Notebook"
 weight: 30
 ---
 
-> Placeholder chronological notebook. Keep weekly entries inside this section.
+[Mycelium Puzzle — October and November project schedule](project-schedule/index.md)
 
 - [Week 01](week-01/index.md)
 - [Week 02](week-02/index.md)
